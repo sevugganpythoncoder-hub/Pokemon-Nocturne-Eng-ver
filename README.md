@@ -13,11 +13,11 @@ Now, onto the important stuff:
 
 ## Disclaimer, Credits & Takedown Contact
 
-• Original Game Created by: Mr. Prinz
-• Unofficial English Translation (Beta v1.0): Community Fan Translation
-• Affiliation: This project is an unofficial, non-commercial fan translation and is not affiliated with or endorsed by Mr. Prinz. All original game assets, story, music, and rights belong to Mr. Prinz (and respective copyright holders).
-• License Scope: The MIT License in this repository applies solely to the custom localization scripts and translation tools created for this project.
-• Creator / Rights-Holder Notice: If you are the original creator or rights holder and would like any part of this release modified or removed, please contact me directly at sevuggan@gmail.com and I will take swift action immediately (in other words: please don't sue me—just email me and I'll take it down right away!).
+• Original Game Created by: Mr. Prinz\
+• Unofficial English Translation (Beta v1.0): Community Fan Translation\
+• Affiliation: This project is an unofficial, non-commercial fan translation and is not affiliated with or endorsed by Mr. Prinz. All original game assets, story, music, and rights belong to Mr. Prinz (and respective \copyright holders).
+• License Scope: The MIT License in this repository applies solely to the custom localization scripts and translation tools created for this project.\
+• Creator / Rights-Holder Notice: If you are the original creator or rights holder and would like any part of this release modified or removed, please contact me directly at sevuggan@gmail.com and I will take swift action immediately (in other words: please don't sue me—just email me and I'll take it down right away!).\
 Now that the legal stuff is out of the way, feel free to check below for how to download and play the game!
 
 ## Download & How to Play
