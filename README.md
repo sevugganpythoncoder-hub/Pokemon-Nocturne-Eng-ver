@@ -1,7 +1,9 @@
-![Version](https://shields.io)
-![Engine](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
+![Version](shields.io/badge/Version-Beta%20v1.0-blue?style=for-the-badge)
+![Engine](shields.io/badge/Engine-EasyRPG%20Player-green?style=for-the-badge)
+![Platform](shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Android-lightgrey?style=for-the-badge)
+![License](shields.io/badge/Scripts%20License-MIT-yellow?style=for-the-badge)
+
+
 
 
 ## Pokémon Nocturne (Beta v1.0) — Unofficial English Translation
