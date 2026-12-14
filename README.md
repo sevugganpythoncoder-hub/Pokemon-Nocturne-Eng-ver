@@ -1,6 +1,3 @@
-
-
-
 ## Pokémon Nocturne (Beta v1.0) — Unofficial English Translation
 
 As the name and description of this repository states, this is an archive of the RPG Maker 2003 fan game Pokémon Nocturne (originally released on June 3, 2022), now translated into English
@@ -8,7 +5,7 @@ As the name and description of this repository states, this is an archive of the
 ## IMPORTANT NOTE:
 
 Since this translation is currently in Beta (v1.0), expect a few bugs, minor phrasing quirks, and occasional repeated words—though the entire game is completely playable from start to finish.
-Please note that I am in no way affiliated with Mr. Prinz or his team. This release is bundled with the EasyRPG Player executable instead of the original RPG_RT.exe, which means it supports native fullscreen and cross-platform compatibility (Windows, Linux, macOS, Android, etc.).
+Please note that I am in no way affiliated with Mr. Prinz or his team. This release is bundled with the EasyRPG Player exe instead of the original RPG_RT.exe, which means it supports native fullscreen and cross-platform compatibility (Windows, Linux, macOS, Android, etc.).
 Now, onto the important stuff:
 
 ## Disclaimer, Credits & Takedown Contact
