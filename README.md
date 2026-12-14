@@ -25,7 +25,7 @@ Now that the legal stuff is out of the way, feel free to check below for how to 
 
 1. Go to the Releases section on the right side of this page and download the latest .zip archive (Beta v1.0).
 2. Extract the entire .zip folder to a normal directory (such as your Desktop).
-3. Double-click Player.exe (EasyRPG Player) to launch the game.
+3. Double-click Player.exe (EasyRPG Player) to launch the game.\
 	• No separate RPG Maker 2003 RTP installation is required.
 
 i have'nt played the whole game yet cause its WAY too big for one person to play,look and remember all existing bugs so if you played it and seen bugs.Feel free to make an issue or email me\
