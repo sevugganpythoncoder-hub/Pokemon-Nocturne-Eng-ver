@@ -31,4 +31,6 @@ Now that the legal stuff is out of the way, feel free to check below for how to 
 3. Double-click Player.exe (EasyRPG Player) to launch the game.
 	• No separate RPG Maker 2003 RTP installation is required.
 
-also i have'nt played the whole game yet cause its WAY too big for one person to play,look and remember all existing bugs so if you played it and seen bugs.Feel free to make an issue or email me
+i have'nt played the whole game yet cause its WAY too big for one person to play,look and remember all existing bugs so if you played it and seen bugs.Feel free to make an issue or email me\
+
+Also, this translation was made using **Translator++**, my German friend **Mohit** (who did half), and **me** (I used Google Translate + Py scripts).
